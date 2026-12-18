@@ -1,9 +1,6 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cardápio de Planos · LR Assessoria Esportiva</title>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cardápio · LR Assessoria Esportiva</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Arimo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -77,63 +74,47 @@ footer{position:relative;margin-top:12mm;padding-top:6mm;border-top:1px solid rg
 .sig b{color:var(--neon);font-size:3.4mm;letter-spacing:.2mm;font-style:italic}
 @media print{html,body{background:none;padding:0}@page{size:210mm 373mm;margin:0}}
 @media (max-width:820px){body{padding:0}.sheet{width:100%;min-height:auto;padding:28px 20px 160px}}
-</style>
-</head>
-<body>
-<main class="sheet">
-  <div class="stripes"></div>
-  <div class="giant">LR</div>
+</style><style>
+.sheet{min-height:315mm}
+h1{font-size:34mm}
+.course{position:relative;z-index:2;margin-top:10mm}
+.course .sec-t{margin-bottom:3mm}
+.list{list-style:none;columns:2;column-gap:10mm}
+.list li{break-inside:avoid;display:flex;align-items:baseline;gap:3mm;padding:3.2mm 0;border-top:1px solid rgba(210,201,191,.22);
+ font-family:Archivo;font-weight:900;font-style:italic;font-stretch:80%;text-transform:uppercase;font-size:6.6mm;line-height:1;color:var(--creme)}
+.list li::before{content:"";flex:none;width:0;height:0;border-top:1.3mm solid transparent;border-bottom:1.3mm solid transparent;border-left:2mm solid var(--neon);transform:translateY(-.6mm)}
+.list li em{font-style:italic;color:var(--neon)}
+.list.one{columns:1}
+.grp{display:grid;grid-template-columns:1fr 1fr;gap:10mm}
+.grp h4{font-size:2.5mm;letter-spacing:.8mm;text-transform:uppercase;color:var(--bege);opacity:.8;margin-bottom:1mm}
+.main{background:linear-gradient(90deg,rgba(219,255,2,.07),transparent 75%);margin-left:-4mm;padding:5mm 0 5mm 4mm;border-left:1.2mm solid var(--neon)}
+.main .list{columns:1}
+</style></head><body><main class="sheet">
+<div class="stripes"></div><div class="giant">LR</div>
+<header><div class="mono">LR</div><div class="meta">Assessoria esportiva<br><b>Lucas Ribeiro</b><br>Fala, Champions!</div></header>
+<div class="rule"><i></i><s></s></div>
+<div class="kicker"><span class="chev">&gt;&gt;&gt;</span> Cardápio do dia</div>
+<h1>Bora<br><em>repor.</em></h1>
+<p class="lede"><strong>O treino de hoje acabou.</strong> Agora é mesa cheia, gente boa e energia de volta. Pra cima, champions!</p>
 
-  <header>
-    <div class="mono">LR</div>
-    <div class="meta">Assessoria esportiva<br><b>Lucas Ribeiro</b><br>Temporada 2027</div>
-  </header>
+<section class="course">
+ <div class="sec-t"><span class="n">01</span><h2>Entrada</h2><span>o aquecimento</span></div>
+ <ul class="list"><li>Salame</li><li>Queijo</li><li>Presunto</li><li>Azeitonas</li></ul>
+</section>
 
-  <div class="rule"><i></i><s></s></div>
+<section class="course main">
+ <div class="sec-t"><span class="n">02</span><h2>Prato principal</h2><span>a prova principal</span></div>
+ <div class="grp">
+  <div><h4>Na brasa</h4><ul class="list"><li>Carne</li><li>Frango</li><li>Panceta</li><li>Linguiça</li></ul></div>
+  <div><h4>Acompanhamentos</h4><ul class="list"><li>Arroz</li><li>Farofa</li><li>Mandioca <em>com bacon</em></li></ul></div>
+ </div>
+</section>
 
-  <div class="kicker"><span class="chev">&gt;&gt;&gt;</span> Cardápio de planos</div>
-  <h1>Escolha<br>o seu ritmo<em>Champion.</em></h1>
-  <p class="lede"><strong>Treino que se adapta à sua vida</strong> — à rotina, ao clima, ao ciclo, às viagens e até àquela noite mal dormida. Gente cuidando de gente, com dúvida tirada todo dia no WhatsApp.</p>
+<section class="course">
+ <div class="sec-t"><span class="n">03</span><h2>Saladas</h2><span>a recuperação</span></div>
+ <ul class="list one"><li>Mix de folhas <em>com mangas</em></li><li>Repolho <em>apimentado</em></li><li>Tomate</li></ul>
+</section>
 
-  <section>
-    <div class="sec-t"><span class="n">01</span><h2>Online</h2><span>planilha personalizada, de onde você estiver</span></div>
-
-    <div class="item">
-      <div class="name"><h3>LR <b>Base</b></h3><span class="tag">Online</span></div>
-      <div class="price"><small>R$</small><strong>200</strong><span class="mo">por mês</span></div>
-      <p class="desc">O ponto de partida. Treino montado pra sua realidade e acompanhamento de perto pra criar constância.</p>
-    </div>
-    <div class="item">
-      <div class="name"><h3>LR <b>Endurance</b></h3></div>
-      <div class="price"><small>R$</small><strong>200</strong><span class="mo">por mês</span></div>
-      <p class="desc">Pra quem quer ir mais longe. Corrida com foco em resistência e evolução de distância.</p>
-    </div>
-    <div class="item star">
-      <div class="name"><h3>LR <b>Performance</b></h3><span class="tag">Corrida + força</span></div>
-      <div class="price"><small>R$</small><strong>380</strong><span class="mo">por mês</span></div>
-      <p class="desc">O plano completo: corrida e fortalecimento na mesma estratégia, pra correr mais forte e com menos lesão.</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="sec-t"><span class="n">02</span><h2>Presencial</h2><span>treino lado a lado com o Lucas</span></div>
-    <div class="pres">
-      <div><div class="x">1x<sub>semana</sub></div><div class="v">R$ 400 <small>/mês</small></div><div class="lbl">Pra começar</div></div>
-      <div><div class="x">2x<sub>semana</sub></div><div class="v">R$ 720 <small>/mês</small></div><div class="lbl">Pra evoluir</div></div>
-      <div><span class="tri"></span><div class="x">3x<sub>semana</sub></div><div class="v">R$ 1.000 <small>/mês</small></div><div class="lbl">Pra transformar</div></div>
-    </div>
-  </section>
-
-  <div class="inc">
-    <p><b>Motivação</b>Incentivo sempre, crítica nunca. Cada treino é uma conquista.</p>
-    <p><b>Constância</b>O plano muda quando a sua semana muda — e você não para.</p>
-    <p><b>Respeito</b>Ao seu corpo, ao seu tempo e ao seu momento.</p>
-  </div>
-
-  <footer>
-    <div class="cta">Transforme rotina<br>em <em>conquista!</em></div>
-    <div class="sig"><b>Pra cima, champions!</b><br>Chama no WhatsApp e<br>escolha seu plano <span class="chev" style="color:var(--neon)">&gt;&gt;</span></div>
-  </footer>
-</main>
-</body>
-</html>
+<footer><div class="cta">Transforme rotina<br>em <em>conquista!</em></div>
+<div class="sig"><b>Bom apetite, champions!</b><br>Motivação + constância<br>+ respeito <span class="chev" style="color:var(--neon)">&gt;&gt;</span></div></footer>
+</main></body></html>
